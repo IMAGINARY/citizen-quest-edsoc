@@ -94,6 +94,19 @@ textures:
           srcs: 'camera.png'
         - name: 'statue'
           srcs: 'statue.png'
+  themes:
+    zsb:
+      bundles:
+        - name: 'town-view'
+          assets:
+            - name: 'icons'
+              srcs: 'icons-zsb.json'
+            - name: 'player-1'
+              srcs: 'player-1-zsb.json'
+            - name: 'player-2'
+              srcs: 'player-2-zsb.json'
+            - name: 'player-3'
+              srcs: 'player-3-zsb.json'
 players:
   1:
     color: '#43f56e'
